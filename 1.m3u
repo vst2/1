@@ -104,6 +104,8 @@ http://195.64.140.147:10043/43
 http://31.210.208.171:8080/fan/index.m3u8?token=+W2MSER
 
 
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/eurokino.png",Ужастик
+https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtLt7nI/3916.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/eurokino.png",Еврокино
