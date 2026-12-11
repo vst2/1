@@ -110,6 +110,12 @@ https://social.tvp.pp.ru/public-playlist/q3sndMn4jxOpMXOiAx_OauuobFGwrYWiWO9SGtL
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/eurokino.png",Ужас ТВ
 http://kinowalk.hopto.org/horrortv_live
 
+#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/135?unique=2026-07-27+13%3A53%3A12.491531&access_token=313f9f43-066e-401a-9645-4dead7dddb50",SeleCaoTV
+http://kinowalk.hopto.org/selecaotv_live
+#EXTINF:-1 tvg-logo="http://kinowalk.hopto.org/static-content/logo/136?unique=2026-07-27+13%3A53%3A27.708328&access_token=1d33d5f2-8488-4625-bdda-098f544bce49",SeleCaoTV1
+http://kinowalk.hopto.org/selecaotv1_live
+
+
 
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/eurokino.png",Еврокино
 http://176.118.197.101/Evrokino/index.m3u8
