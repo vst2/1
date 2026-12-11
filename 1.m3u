@@ -69,8 +69,8 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-tv.png",Матч!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
 
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-tv.png",Матч! Страна
-http://195.64.140.147:10099/99
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-tv.png",Матч! Планета
+http://212.0.211.102:9999/play/a00b/index.m3u8
 
 
 
