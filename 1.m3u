@@ -69,10 +69,11 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-tv.png",Матч!
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
 
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-tv.png",Матч! Планета
-http://212.0.211.102:9999/play/a00b/index.m3u8
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-tv.png",Матч! Премьер
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
 
-
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-tv.png",Матч! Страна
+http://185.46.16.239:8000/Match_Nash_Sport
 
 #EXTINF:-1 tvg-logo="https://toplogos.ru/images/logo-dom-kino.png",Дом Кино
 https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
