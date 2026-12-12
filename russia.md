@@ -2,7 +2,7 @@
 
 <h2>DVB-T2</h2>
 
-https://ru.wikipedia.org/wiki/Цифровое_телевидение_в_России#Мультиплексы (only in Russian language)
+
 
 |  # |      Channel       | Link  | Logo | EPG id |
 |:--:|:------------------:|:-----:|:----:|:------:|
