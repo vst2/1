@@ -10,6 +10,7 @@ https://ru.wikipedia.org/wiki/Цифровое_телевидение_в_Рос�
 |  2 |     Россия 1     | [>](https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8) | <img height="20" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png"/> | Russia1.ru |
 |  3 |     Матч ТВ Ⓢ      | [>](https://streaming.televizor-24-tochka.ru/live/6.m3u8) | <img height="20" src="https://i.imgur.com/kFdooR4.png"/> | Match.ru |
 |  4 |       НТВ Ⓢ        | [>](http://ott-cdn.ucom.am/s17/index.m3u8) | <img height="20" src="https://i.imgur.com/DtQX5P2.png"/> | NTV.ru |
+|  4 |       НТВ ХИТ      | [>](https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8)) | <img height="20" src="https://iptvx.one/picons/ntv-xit.png"/> | NTV.ru |
 |  5 |   Пятый канал Ⓢ    | [>](https://streaming.televizor-24-tochka.ru/live/8.m3u8) | <img height="20" src="https://i.imgur.com/u8Q69D9.png"/> | 5Kanal.ru |
 |  6 | Россия-Культура Ⓢ  | [>](https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8) | <img height="20" src="https://i.imgur.com/S12gaLc.png"/> | RussiaK.ru |
 |  7 |    Россия-24 (1080p)     | [>](https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8) | <img height="20" src="https://i.imgur.com/tpqsFzm.png"/> | Russia24.ru |
