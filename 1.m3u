@@ -57,6 +57,9 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
 #EXTINF:-1 tvg-logo="https://telik.live/images/ajaxsearch/85e8cb4a8925bb4e47bb09253af88a17.png",Домашний
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 
+#EXTINF:-1,Всё ТВ HD
+https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
+
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/tv3-ru.png",ТВ3
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
 
