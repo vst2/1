@@ -1,6 +1,6 @@
-#EXTM3U url-tvg="https://iptvx.one/EPG"
+#EXTM3U 
 
-#EXTINF:-1 tvg-id="pervy",Первый
+#EXTINF:-1,Первый
 https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 
 #EXTINF:-1,Россия 1
