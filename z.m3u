@@ -75,6 +75,12 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
 #EXTINF:-1,Всё ТВ HD
 https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
 
+#EXTINF:-1,Миллет
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MILLET/variant.m3u8
+
+#EXTINF:-1,НТС
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTSHD/variant.m3u8
+
 #EXTINF:-1,МУЗ-ТВ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
 
