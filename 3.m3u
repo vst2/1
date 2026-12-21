@@ -1,11 +1,21 @@
 #EXTM3U 
 
-#EXTINF:-1, Матч! Планета
-http://bl.uma.media/live/126869/HLS/1258291_3/4/4/playlist.m3u8
-
-
-#EXTINF:-1, Матч! Страна
-http://streamer1.ruslanatv.ru/russia/match_strana_2023/playlist.m3u8
+#EXTINF:-1 group-title="Спортивные", Матч! Игра
+  https://federaltv-migra.cdnvideo.ru/migra/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Спортивные", Матч! Игра HD
+  http://hlstv.kem.211.ru/239.211.200.11/stream.m3u8
+#EXTINF:-1 group-title="Спортивные", Матч! Игра HD 🟥
+  http://127.0.0.1:6878/ace/getstream?id=762e1d11f7d07029f316c6f61b8ef73289c6673c&.mp4
+#EXTINF:-1 group-title="Спортивные", Матч! Планета
+  http://bl.uma.media/live/126869/HLS/1258291_3/4/4/playlist.m3u8
+#EXTINF:-1 group-title="Спортивные", Матч! Планета 🟥   
+  http://127.0.0.1:6878/ace/getstream?id=106c8656fca0ca91a696110467788d202d7111af&.mp4
+#EXTINF:-1 group-title="Спортивные", Матч! Страна
+  http://streamer1.ruslanatv.ru/russia/match_strana_2023/playlist.m3u8
+#EXTINF:-1 group-title="Спортивные" tvg-id="match-nash-sport", Матч! Страна HD
+  https://bl.uma.media/live/291661/HLS/4614144_3,2883584_2,1153024_1/1613109268/2fb2de98a984b4b86bc2cdd980da3430/playlist.m3u8
+#EXTINF:-1 group-title="Спортивные" tvg-id="match-nash-sport", Матч! Страна HD 🟥
+  http://127.0.0.1:6878/ace/getstream?id=ef9c77bd94783448b8edb552109f5f15b2bd82d1&.mp4
 
 #EXTINF:-1, Киноужас HD
 http://hlstv.kem.211.ru/239.211.200.43/stream.m3u8
