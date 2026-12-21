@@ -6,3 +6,6 @@ http://bl.uma.media/live/126869/HLS/1258291_3/4/4/playlist.m3u8
 
 #EXTINF:-1, Матч! Страна
 http://streamer1.ruslanatv.ru/russia/match_strana_2023/playlist.m3u8
+
+#EXTINF:-1, Киноужас HD
+http://hlstv.kem.211.ru/239.211.200.43/stream.m3u8
